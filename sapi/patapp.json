@@ -68,5 +68,10 @@
 		"hospital_code" : "GEORA",
 		"hospital_name" : "Geora Hospital, Thaliparamba",
 		"url" : "https://59.96.61.158:62000"
+	},
+	{
+		"hospital_code" : "BBH",
+		"hospital_name" : "Bishop Benziger Hospital, Kollam",
+		"url" : "https://117.247.101.89:62000"
 	}
 ]
