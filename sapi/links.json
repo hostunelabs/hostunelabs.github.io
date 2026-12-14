@@ -342,7 +342,12 @@
 	},
 	{
 		"code" : "HCHSM",
-		"url" : "https://hchsm.mywire.org:62000",
+		"url" : "https://hchsm.duckdns.org:62000",
 		"url2" : "https://192.168.0.251:62000"
+	},
+	{
+		"code" : "HCHPT",
+		"url" : "https://hchpt.duckdns.org:62000",
+		"url2" : "https://192.168.1.251:62000"
 	}
 ]
