@@ -35,23 +35,28 @@
 
   <div class="sales-enquiry-bar">
     <div class="container-fluid">
-      <div class="row">
-        <div class="col-12 text-end pr-2">
-          <span class="sales-text">For Sales:</span>
-          <a href="tel:+919744554567" class="phone-link">📞 9744554567</a>,
-          <a href="tel:9446623322" class="phone-link">9446623322</a>
+      <div class="d-flex align-items-center justify-content-between">
+        <div class="sales-bar-left d-none d-md-flex align-items-center gap-3">
+          <span><i class="bi bi-shield-check text-success me-1"></i> ABDM &amp; NABH Ready HMS</span>
+          <span class="bar-divider">|</span>
+          <span><i class="bi bi-geo-alt me-1"></i> Kochi &middot; Kollam &middot; Palakkad</span>
+        </div>
+        <div class="sales-bar-right ms-auto d-flex align-items-center gap-3 flex-wrap">
+          <span><span class="sales-text">Sales:</span> <a href="tel:+919744554567"><i class="bi bi-telephone-fill me-1"></i>+91 9744 55 4567</a>, <a href="tel:+919446623322">+91 94466 23322</a></span>
+          <a href="mailto:info@hostune.in" class="d-none d-sm-inline-flex align-items-center gap-1"><i class="bi bi-envelope-fill"></i> info@hostune.in</a>
+          <a href="https://wa.me/919744554567" target="_blank" rel="noopener" class="sales-whatsapp-pill"><i class="bi bi-whatsapp"></i> WhatsApp</a>
         </div>
       </div>
     </div>
   </div>
 
-  <header id="header" class="header d-flex align-items-center fixed-top" style="padding-top: 2.6em;">
+  <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-         <img src="assets/img/logo.png" alt="">
-        <h1 class="sitename">Hostune</h1>
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="Hostune Home">
+        <img src="assets/img/logo-light.png" alt="Hostune Logo" class="logo-light">
+        <img src="assets/img/logo-dark.png" alt="Hostune Logo" class="logo-dark">
+        <span class="visually-hidden">Hostune</span>
       </a>
 
       <nav id="navmenu" class="navmenu">
@@ -59,34 +64,14 @@
           <li><a href="index.html#hero" class="active">Home</a></li>
           <li><a href="index.html#about">About</a></li>
           <li><a href="solutions-details.html">Solutions</a></li>
-          <li><a href="index.html#products">Our Products</a></li>
-          <!--<li><a href="index.html#pricing">Pricing</a></li>
-          <li><a href="index.html#team">Team</a></li> 
-          <li><a href="blog.html">Blog</a></li>-->
-<!--           <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li> 
-          <li><a href="index.html#contact">Contact</a></li>
-          -->
+          <li><a href="index.html#mobile-apps">Mobile Apps</a></li>
+          <li><a href="index.html#upcoming">Upcoming</a></li>
+          <li><a href="index.html#products">App Gallery</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-     <!--  <a class="btn-getstarted" href="index.html#contact">Contact Us</a> -->
+      <a class="btn-getstarted" href="index.html#contact">Book a Demo</a>
 
     </div>
   </header>
@@ -103,6 +88,10 @@
           <div class="col-lg-10">
             <h2 data-aos="fade-up" data-aos-delay="100">Harmonizing Healthcare Systems</h2>
             <p data-aos="fade-up" data-aos-delay="200">Streamline Operations, Enhance Patient Care, and Improve Efficiency with the best HMS Solution - Tune HIS</p>
+            <div class="hero-cta-group" data-aos="fade-up" data-aos-delay="300">
+              <a href="#contact" class="btn-hero-primary"><i class="bi bi-calendar-check"></i> Book a Live Demo</a>
+              <a href="#mobile-apps" class="btn-hero-secondary"><i class="bi bi-phone"></i> Explore Mobile Apps</a>
+            </div>
           </div>
 <!--           <div class="col-lg-5" data-aos="fade-up" data-aos-delay="300">
             <form action="forms/newsletter.php" method="post" class="php-email-form">
@@ -164,7 +153,12 @@
             <h3>About Us</h3>
             <h2>Tuning Health Care</h2>
             <p>Hostune Labs Pvt. Ltd. is a young, dynamic information technology company founded in 2021, driven by professionals with 50+ years of combined experience in healthcare software development. Focusing on creating harmonious connections between people and devices in healthcare institutions, Hostune enables swift, error-free information flow that significantly improves patient care efficiency.</p>
-            <!-- <a href="#" class="read-more"><span>Read More</span><i class="bi bi-arrow-right"></i></a> -->
+            <ul class="about-highlights">
+              <li><i class="bi bi-check-circle-fill"></i> 50+ years combined healthcare software expertise</li>
+              <li><i class="bi bi-check-circle-fill"></i> 200+ healthcare facilities powered across India</li>
+              <li><i class="bi bi-check-circle-fill"></i> Seamless clinician, lab &amp; device connectivity</li>
+            </ul>
+            <a href="solutions-details.html" class="read-more"><span>Explore Solutions</span><i class="bi bi-arrow-right"></i></a>
           </div>
 
           <div class="col-xl-7">
@@ -172,6 +166,7 @@
 
               <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="icon-box">
+                  <span class="pillar-num">01</span>
                   <i class="bi bi-window-stack"></i>
                   <h3>Intuitive Design</h3>
                   <p>Every user interaction is thoughtfully crafted for maximum efficiency</p>
@@ -180,22 +175,25 @@
 
               <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div class="icon-box">
+                  <span class="pillar-num">02</span>
                   <i class="bi bi-clipboard-pulse"></i>
                   <h3>Standardizations</h3>
-                  <p>Complaints as per NABH and other standardizations.</p>
+                  <p>Compliant with NABH, ABDM, HL7, and global healthcare standards.</p>
                 </div>
               </div> <!-- End Icon Box -->
 
               <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="icon-box">
+                  <span class="pillar-num">03</span>
                   <i class="bi bi-shield-check"></i>
                   <h3>Proven Reliability</h3>
-                  <p>Trusted by 100+ healthcare facilities across India within a short time</p>
+                  <p>Trusted by 200+ healthcare facilities across India within a short time</p>
                 </div>
               </div> <!-- End Icon Box -->
 
               <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
                 <div class="icon-box">
+                  <span class="pillar-num">04</span>
                   <i class="bi bi-person-check"></i>
                   <h3>Expert Driven Development</h3>
                   <p>Built with direct input from healthcare professionals</p>
@@ -221,21 +219,21 @@
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+              <span data-purecounter-start="0" data-purecounter-end="200" data-purecounter-duration="1" class="purecounter"></span>
               <p>Satisfied Clients</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="52" data-purecounter-duration="1" class="purecounter"></span>
+              <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
               <p>Integrated Modules</p>
             </div>
           </div><!-- End Stats Item -->
 
           <div class="col-lg-3 col-md-6">
             <div class="stats-item text-center w-100 h-100">
-              <span data-purecounter-start="0" data-purecounter-end="4800" data-purecounter-duration="1" class="purecounter"></span>
+              <span class="stat-text">1 Million+</span>
               <p>Hours Of Onsite Support</p>
             </div>
           </div><!-- End Stats Item -->
@@ -355,6 +353,203 @@
 
     </section><!-- /Solutions Section -->
 
+    <!-- Mobile Apps Showcase Section -->
+    <section id="mobile-apps" class="apps-showcase section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Mobile Apps &amp; Digital Ecosystem</h2>
+        <p>Connected Android &amp; iOS applications for doctors, patients, hospital administrators, and smart waiting-area displays — all powered by Tune HIS.</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- DocTune -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="app-card">
+              <div>
+                <div class="app-card-header">
+                  <div class="app-icon-box doctune" aria-hidden="true"><i class="bi bi-heart-pulse-fill"></i></div>
+                  <div>
+                    <h3 class="app-title">DocTune</h3>
+                    <p class="app-subtitle">Doctor's Clinical App</p>
+                  </div>
+                </div>
+                <div class="app-badges">
+                  <span class="app-badge rating"><i class="bi bi-star-fill"></i> 5.0</span>
+                  <span class="app-badge">Android &amp; iOS</span>
+                  <span class="app-badge">1K+ Downloads</span>
+                </div>
+                <p class="app-desc">Complete clinical companion for doctors featuring outpatient/inpatient management, voice assistance &amp; AI predictions, and tele-consultation.</p>
+                <ul class="app-features-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Clinical charts, vitals &amp; ICD 10/11</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Medicine, lab &amp; radiology orders</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Surgery calendar &amp; discharge proposals</li>
+                </ul>
+              </div>
+              <div class="app-store-links">
+                <a href="https://play.google.com/store/apps/details?id=com.hostune.doctune" target="_blank" rel="noopener" class="store-btn play"><i class="bi bi-google-play"></i> Google Play</a>
+                <a href="https://apps.apple.com/in/app/doctune-by-hostune-labs/id6748558932" target="_blank" rel="noopener" class="store-btn apple"><i class="bi bi-apple"></i> App Store</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- TuneHealth -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="app-card">
+              <div>
+                <div class="app-card-header">
+                  <div class="app-icon-box tunehealth" aria-hidden="true"><i class="bi bi-person-heart"></i></div>
+                  <div>
+                    <h3 class="app-title">TuneHealth</h3>
+                    <p class="app-subtitle">Patient Engagement App</p>
+                  </div>
+                </div>
+                <div class="app-badges">
+                  <span class="app-badge rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                  <span class="app-badge">Android &amp; iOS</span>
+                  <span class="app-badge">Patient Portal</span>
+                </div>
+                <p class="app-desc">Empower patients to book doctor appointments, access hospital-published lab &amp; radiology reports, and manage medications from anywhere.</p>
+                <ul class="app-features-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Lab reports &amp; discharge summaries</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Appointment &amp; medication alerts</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Health articles &amp; emergency info</li>
+                </ul>
+              </div>
+              <div class="app-store-links">
+                <a href="https://play.google.com/store/apps/details?id=com.hostune.tunehealth" target="_blank" rel="noopener" class="store-btn play"><i class="bi bi-google-play"></i> Google Play</a>
+                <a href="https://apps.apple.com/in/app/tunehealth-by-hostune-labs/id6757376572" target="_blank" rel="noopener" class="store-btn apple"><i class="bi bi-apple"></i> App Store</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- TuneMIS / TuneHIS -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="app-card">
+              <div>
+                <div class="app-card-header">
+                  <div class="app-icon-box tunemis" aria-hidden="true"><i class="bi bi-bar-chart-line-fill"></i></div>
+                  <div>
+                    <h3 class="app-title">TuneMIS / TuneHIS</h3>
+                    <p class="app-subtitle">Hospital Administration &amp; MIS</p>
+                  </div>
+                </div>
+                <div class="app-badges">
+                  <span class="app-badge rating"><i class="bi bi-star-fill"></i> 4.8</span>
+                  <span class="app-badge">Android &amp; iOS</span>
+                  <span class="app-badge">1K+ Downloads</span>
+                </div>
+                <p class="app-desc">Mobile command center for hospital directors and administrators to monitor live collections, occupancy, and departmental KPIs.</p>
+                <ul class="app-features-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Real-time revenue &amp; billing summaries</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Department-wise OP/IP tracking</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Multi-branch administrative oversight</li>
+                </ul>
+              </div>
+              <div class="app-store-links">
+                <a href="https://play.google.com/store/apps/details?id=com.hostune.tunemis" target="_blank" rel="noopener" class="store-btn play"><i class="bi bi-google-play"></i> Google Play</a>
+                <a href="https://apps.apple.com/in/app/tunehis-by-hostune-labs/id6747966117" target="_blank" rel="noopener" class="store-btn apple"><i class="bi bi-apple"></i> App Store</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- TuneQue -->
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="app-card">
+              <div>
+                <div class="app-card-header">
+                  <div class="app-icon-box tuneque" aria-hidden="true"><i class="bi bi-tv-fill"></i></div>
+                  <div>
+                    <h3 class="app-title">TuneQue</h3>
+                    <p class="app-subtitle">Kiosk &amp; Smart TV Queue Display</p>
+                  </div>
+                </div>
+                <div class="app-badges">
+                  <span class="app-badge">Android TV &amp; Kiosk</span>
+                  <span class="app-badge">Token Management</span>
+                </div>
+                <p class="app-desc">Smart TV Display System App for hospitals, clinics, pharmacies, and diagnostic labs to display real-time token numbers and waiting-area announcements.</p>
+                <ul class="app-features-list">
+                  <li><i class="bi bi-check-circle-fill"></i> Live OPD, IPD, lab &amp; pharmacy tokens</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Waiting-area digital announcements</li>
+                </ul>
+              </div>
+              <div class="app-store-links">
+                <a href="https://play.google.com/store/apps/details?id=com.hostune.tuneque" target="_blank" rel="noopener" class="store-btn play"><i class="bi bi-google-play"></i> Google Play</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Mobile Apps Showcase Section -->
+
+    <!-- Upcoming Features & Roadmap Section -->
+    <section id="upcoming" class="upcoming-section section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Upcoming Innovations</h2>
+        <p>What we are building next to future-proof your hospital with AI, cloud-native workflows, and national health-stack interoperability.</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="roadmap-card">
+              <span class="roadmap-pill"><i class="bi bi-stars"></i> Coming Soon</span>
+              <h3>AI-Assisted Web EMR + HIMS</h3>
+              <p>Next-generation browser-native EMR and Hospital Information Management System powered by clinical AI — featuring voice-to-SOAP documentation, smart diagnosis &amp; investigation suggestions, and zero-footprint deployment.</p>
+              <div class="roadmap-tags">
+                <span>Voice-to-Text Notes</span>
+                <span>AI Clinical Summaries</span>
+                <span>100% Web-Based HIMS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="roadmap-card">
+              <span class="roadmap-pill beta"><i class="bi bi-shield-check"></i> In Rollout</span>
+              <h3>Full ABDM &amp; ABHA Compatibility</h3>
+              <p>End-to-end Ayushman Bharat Digital Mission (ABDM) integration enabling instant ABHA ID creation &amp; verification, scan-and-share OPD tokens, and consent-driven Health Information Exchange (HIE-CM).</p>
+              <div class="roadmap-tags">
+                <span>ABHA ID &amp; Scan-to-Share</span>
+                <span>M1 / M2 / M3 Ready</span>
+                <span>FHIR Health Records</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="roadmap-card">
+              <span class="roadmap-pill"><i class="bi bi-graph-up-arrow"></i> Roadmap</span>
+              <h3>Predictive Hospital Analytics</h3>
+              <p>AI-driven operational intelligence for bed occupancy forecasting, pharmacy stockout prevention, and automated NABH quality-indicator tracking across single and multi-branch hospitals.</p>
+              <div class="roadmap-tags">
+                <span>Bed &amp; OT Forecasting</span>
+                <span>Smart Inventory AI</span>
+                <span>Automated NABH KPIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="roadmap-card">
+              <span class="roadmap-pill beta"><i class="bi bi-camera-video"></i> Expanding</span>
+              <h3>Unified Telehealth &amp; Remote Monitoring</h3>
+              <p>Seamless HD video consultations, remote vitals sync, and automated WhatsApp follow-up workflows embedded directly inside the doctor's Web EMR and TuneHealth patient app.</p>
+              <div class="roadmap-tags">
+                <span>Embedded Video Consults</span>
+                <span>WhatsApp Care Journeys</span>
+                <span>Remote Vitals Sync</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Upcoming Features Section -->
+
 
 
     <!-- Portfolio Section -->
@@ -362,8 +557,8 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Our Products</h2>
-        <p>Explore our cutting-edge solutions designed to transform healthcare operations, streamline workflows, and enhance patient care across hospitals, laboratories, pharmacies, and beyond.</p>
+        <h2>Interface &amp; App Gallery</h2>
+        <p>Preview screens from across our mobile apps, desktop modules, and web dashboards designed for hospitals, laboratories, and pharmacies.</p>
       </div><!-- End Section Title -->
 
       <div class="container">
@@ -774,7 +969,7 @@
                   <i class="bi bi-geo-alt"></i>
                   <h3>Hostune Labs Pvt Ltd</h3>
                   <p>CIN : U72900KL2021PTC072629</p>
-                  <p>Kochi | Kollam | Palakkad</p>
+                  <p>Colours Building, Kallumthazham, Kollam, Keralam 691004</p>
                 </div>
               </div><!-- End Info Item -->
 
@@ -872,7 +1067,8 @@
           <ul>
             <li><a href="#">Home</a></li>
             <li><a href="solutions-details.html">Solutions</a></li>
-            <li><a href="download.html" style="color:blue; font-weight:bold" >Downloads</a></li>
+            <li><a href="#mobile-apps">Mobile Apps</a></li>
+            <li><a href="download.html">Downloads</a></li>
           </ul>
         </div>
 
@@ -880,7 +1076,8 @@
 
         <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
           <h4>Contact Us</h4>
-          <p>Hostune Labs Pvt Ltd</p>
+          <p><strong>Hostune Labs Pvt Ltd</strong></p>
+          <p>Colours Building, Kallumthazham,<br>Kollam, Keralam 691004</p>
           <p><strong>Phone:</strong> <span><a href="tel:+919744554567"><b>+91 97 44 55 4567</b></a></span></p>
           <p><strong>Email:</strong> <span><a href="mailto:info@hostune.in">info@hostune.in</a></span></p>
           <p><strong>WhatsApp:</strong> <span><a target="_blank" href="https://wa.me/919744554567">+91 97 44 55 4567</a></span></p>
