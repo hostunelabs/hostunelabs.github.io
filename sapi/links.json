@@ -354,5 +354,10 @@
 		"code" : "MADHAVA",
 		"url" : "https://117.247.189.189:62000",
 		"url2" : "https://192.168.1.251:62000"
+	},
+	{
+		"code" : "HCHHC",
+		"url" : "https://hchhc.duckdns.org:62000",
+		"url2" : "https://192.168.1.251:62000"
 	}
 ]
